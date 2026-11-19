@@ -1,96 +1,62 @@
-# 🌐 Mohamed Gomaa — Data Analyst Portfolio
+# ⚡ Mohamed Gomaa — Data Analyst & BI Specialist Portfolio
 
-An elite, high-performance, dark-premium personal portfolio website showcasing verified Data Analytics, SQL Database Design, and Business Intelligence (Power BI) projects.
+A world-class, high-performance personal portfolio website built on an **Obsidian Black & Neon Orange** design system. Engineered to showcase enterprise-grade Data Analytics, SQL Database Architecture, and Business Intelligence (Power BI) projects.
 
-![Portfolio Preview](assets/images/mohamed-gomaa.jpg)
-
----
-
-## 📌 Features
-
-- **Dark Premium Visual Identity:** Tailored charcoal and deep navy theme (`#070a12`, `#0c1222`) with electric blue and cyan accents (`#38bdf8`, `#3b82f6`).
-- **100% Authentic Project Data:** Every single chart, metric, and screenshot is extracted directly from Mohamed's real repositories (FIFA World Cup BI, Hajj Operations SQL, Cost of Living Python EDA, E-Commerce Orders).
-- **Interactive Deep-Dive Case Studies:** Tabbed modal system allowing technical recruiters to explore:
-  1. *Executive Overview & Problem Statement*
-  2. *Data Architecture & Actual SQL / DAX Code Snippets*
-  3. *High-Resolution Visual Gallery (with Lightbox Zoom)*
-  4. *Verified Key Findings & Actionable Business Recommendations*
-- **Interactive Project Filtering:** Seamlessly filter projects across *All*, *Power BI & DAX*, *SQL & Databases*, and *Python & EDA*.
-- **Direct Integration with ATS CV:** One-click download of `Mohamed_Gomaa_Data_Analyst_CV.pdf`.
-- **Zero-Dependency Architecture:** Lightning-fast load times (<50ms), 100/100 Lighthouse performance, fully responsive across mobile, tablet, and desktop without requiring Node.js or build steps.
+🌐 **Live Website:** [https://mohamedgomaa11111.github.io/portfolio/](https://mohamedgomaa11111.github.io/portfolio/)
 
 ---
 
-## 📂 File Architecture
+## 💎 Design System & Visual Identity
 
-```
-portfolio/
-├── index.html                   # Main Semantic HTML5 Landing Page
-├── README.md                    # Project Documentation & Deployment Guide
-└── assets/
-    ├── css/
-    │   └── style.css            # Dark Premium CSS3 Design System
-    ├── js/
-    │   ├── main.js              # Interactivity, Filtering, Lightbox, Modals
-    │   └── case-studies-data.js # Rich Structured Data for all Case Studies
-    ├── images/
-    │   ├── mohamed-gomaa.jpg    # Verified Profile Photograph
-    │   └── projects/
-    │       ├── fifa/            # 6 Full-Resolution Power BI Dashboards & Star Schema
-    │       ├── hajj/            # 6 SQL SSMS Query Execution Screenshots
-    │       ├── cost_of_living/  # Python Matplotlib/Seaborn Correlation Plots
-    │       ├── orders/          # Retail EDA Sales & Cancellation Charts
-    │       └── global_importers/# Enterprise Margin Analytics Preview
-    └── docs/
-        └── Mohamed_Gomaa_Data_Analyst_CV.pdf # ATS-Optimized One-Page CV
-```
+- **Color Palette:** Deep Obsidian Black (`#070709`) with warm amber ambient radial glows, architectural grid lines, and vibrant neon orange accents (`#FF5722` to `#FF8A00`).
+- **Interactive Animations:**
+  - Full-screen animated **MG** monogram preloader splash screen.
+  - Floating glassmorphic pill navbar (`backdrop-filter: blur(16px)`).
+  - Double neon orange glowing photo frame with an orbital circulating dot.
+  - 3x3 Services grid featuring real-time mouse-tracking radial spotlight glows.
+  - Interactive KPI counters (14.9M+ Trips, 40M+ Attendees, 2.85M EGP Revenue, 11+ Projects).
+- **Comprehensive Case Study Modal Engine:**
+  - 4-tabbed modal system (*Overview*, *Architecture*, *Visuals & Charts*, *Key Findings*).
+  - High-resolution visual gallery with click-to-enlarge lightbox viewing.
+  - Direct links to GitHub repositories and executive case study PDFs.
+- **Bilingual Interface (EN / AR):** Instant toggle between English and Arabic with tailored RTL typography using Google's `Cairo` font.
+- **ATS-Friendly CV Integration:** One-click direct download of `Mohamed_Gomaa_Data_Analyst_CV.pdf`.
 
 ---
 
-## 🚀 How to Run Locally
+## 🚀 Featured Projects
 
-### Option 1: Direct Double Click
-Simply double-click `index.html` to open the portfolio in any web browser (Google Chrome, Microsoft Edge, Firefox, Safari).
-
-### Option 2: Local HTTP Server (Recommended)
-Open PowerShell or Terminal in this folder and run:
-
-```bash
-python -m http.server 3000
-```
-
-Then visit: [http://localhost:3000](http://localhost:3000)
-
----
-
-## ☁️ How to Deploy on GitHub Pages (Free Hosting)
-
-To make your portfolio accessible worldwide under your own personal link (`https://MohamedGomaa11111.github.io`):
-
-1. **Create a new repository on GitHub** named:
-   ```
-   MohamedGomaa11111.github.io
-   ```
-   *(Must match your exact GitHub username)*
-
-2. **Upload the contents of the `portfolio` folder** to the root of this new repository:
-   - `index.html` must be in the root directory.
-   - `assets/` folder must be in the root directory.
-
-3. **Enable GitHub Pages:**
-   - Go to your repository **Settings** &rarr; **Pages**.
-   - Under **Build and deployment** &rarr; **Branch**, select `main` and `/ (root)`.
-   - Click **Save**.
-
-4. Your portfolio will be live at:
-   **`https://mohamedgomaa11111.github.io`** 🚀
+| Project | Category | Tech Stack | Key Metrics |
+| :--- | :--- | :--- | :--- |
+| **Cairo Metro Operations Intelligence** | SQL & Transit Analytics | SQL Server, T-SQL, Multi-CTEs, LAG() | 14.9M+ trips, Multi-CTE fan-out prevention, 54.2% crowding/delay attribution |
+| **B.Laban Operations Intelligence Suite** | Power BI & Retail Operations | Power BI, SQL Server, DAX, Python | 2.85M EGP revenue, 9.3 tons food waste, omnichannel channel mix |
+| **FIFA World Cup Historical Analytics** | Power BI & Data Modeling | Power BI, DAX, Python, Star Schema | 92 years (1930-2022), 964 matches, 2,720 goals, 40M+ cumulative attendees |
+| **Hajj Operations Intelligence** | SQL & Operational Analytics | SQL Server, T-SQL, LAG(), DENSE_RANK() | 81.5% delays isolated to 2 corridors, Day-over-Day delay tracking |
+| **AI Data Analyst Pro** | Python & AI Applications | Python, Streamlit, Google Gemini AI, Plotly | Bilingual text-to-chart generation, automated EDA, IQR winsorization |
+| **Global Cost of Living Crisis 2026** | Python & Statistical EDA | Python, Pandas, NumPy, Seaborn | 190+ countries, 500+ cities, 9 publication-grade analytical charts |
+| **Global Importers Enterprise Sales** | Power BI & Financial Analytics | Power BI, DAX, Power Query, Star Schema | $20.04M gross revenue, 1M+ units, 49.92% net profit margin |
+| **Retail Sales Performance Analytics** | Power BI & Commercial BI | Power BI, DAX, Data Modeling | Multi-branch daily sales monitoring, category margin ranking |
+| **E-Commerce Orders & Revenue** | Python & Customer Science | Python, Pandas, RFM Analysis, Seaborn | RFM segmentation, cohort retention, 48.7% margin in top 12% buyers |
+| **Executive Sales Insights** | Power BI & Executive Reporting | Power BI, DAX, KPI Scorecards | C-suite target variance tracking, regional sales velocity benchmarking |
+| **Amazon Customer Analytics** | Power BI & Customer Retention | Power BI, DAX, Customer Churn | 77.13% repeat buyer rate, 2,000+ churned account isolation |
 
 ---
 
-## 👤 Author & Contact
+## 🛠️ Tech Stack & Foundations
+
+- **Frontend Architecture:** Semantic HTML5, CSS3 Custom Properties (Variables), Vanilla ES6+ JavaScript.
+- **Typography:** `Plus Jakarta Sans`, `Inter`, `Cairo`.
+- **Icons:** Font Awesome 6.5.
+- **Zero Build Dependencies:** Native browser performance, sub-second initial load, zero npm/Node.js build step required.
+
+---
+
+## 📬 Contact & Connect
 
 - **Name:** Mohamed Gomaa
-- **Role:** Data Analyst
-- **Email:** mg6666558@gmail.com
-- **LinkedIn:** [https://linkedin.com/in/mohamed-gomaa-b405582a](https://linkedin.com/in/mohamed-gomaa-b405582a)
-- **GitHub:** [https://github.com/MohamedGomaa11111](https://github.com/MohamedGomaa11111)
+- **Role:** Data Analyst | BI & SQL Specialist
+- **Education:** B.Sc. in Software Engineering, Arab Academy for Science, Technology & Maritime Transport (AASTMT)
+- **Email:** [mohamed.gomaa.da@gmail.com](mailto:mohamed.gomaa.da@gmail.com)
+- **LinkedIn:** [linkedin.com/in/mohamed-gomaa-b405582a9](https://www.linkedin.com/in/mohamed-gomaa-b405582a9)
+- **GitHub:** [github.com/MohamedGomaa11111](https://github.com/MohamedGomaa11111)
+- **WhatsApp:** [+20 103 217 4365](https://wa.me/201032174365)
