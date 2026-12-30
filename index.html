@@ -1,983 +1,588 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mohamed Gomaa | Data Analyst & BI Specialist</title>
-  <meta name="description" content="Portfolio of Mohamed Gomaa - Data Analyst & BI Specialist. Software Engineering graduate specializing in SQL Server, Power BI, DAX, Python, and dimensional data modeling.">
+  <meta name="theme-color" content="#05070D">
+  <title>Mohamed Gomaa | Aviation BI, Data Analyst &amp; SQL Architect</title>
+  <meta name="description" content="Mohamed Gomaa — Data Analyst & Business Intelligence Specialist. Explore 14 enterprise analytics projects including $15.59B Aviation Revenue & Pricing Intelligence, 496K-defect FAA Safety Command Center, SQL Server, Power BI, and Python/ML systems.">
   <meta name="author" content="Mohamed Gomaa">
+  <link rel="canonical" href="https://mohamedgomaa11111.github.io/portfolio/">
 
-  <!-- Open Graph / Meta -->
-  <meta property="og:title" content="Mohamed Gomaa | Data Analyst Portfolio">
-  <meta property="og:description" content="Explore real-world Data Analytics projects, SQL case studies, and executive Power BI dashboards by Mohamed Gomaa.">
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="Mohamed Gomaa | Data Analyst & Aviation BI Specialist">
+  <meta property="og:description" content="14 enterprise analytics projects across Aviation ($15.59B / 38.9M tickets / 496K defects), SQL Server, Power BI, Python & ML.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/images/mohamed-gomaa.jpg">
+  <meta property="og:image" content="https://mohamedgomaa11111.github.io/portfolio/assets/images/optimized/photo_graduation_gown.webp">
+  <meta name="twitter:card" content="summary_large_image">
 
-  <!-- Favicon Monogram SVG -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='25' fill='%23070709'/><rect x='5' y='5' width='90' height='90' rx='20' fill='none' stroke='%23FF5722' stroke-width='4'/><text x='50%' y='62%' font-family='sans-serif' font-weight='800' font-size='42' fill='%23FFFFFF' text-anchor='middle'>MG</text></svg>">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23F5B942'/%3E%3Cstop offset='100%25' stop-color='%23FF6B2B'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%2305070D'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='26' fill='%23FFFFFF'%3EMG%3C/text%3E%3C/svg%3E">
 
-  <!-- Google Fonts: Plus Jakarta Sans & Inter (English) + Cairo (Arabic) -->
+  <!-- Fonts: Outfit / Plus Jakarta Sans / Cairo / JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Font Awesome Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Preload primary hero portrait -->
+  <link rel="preload" as="image" href="assets/images/optimized/photo_graduation_gown.webp" type="image/webp">
 
-  <!-- Stylesheet -->
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+  <a href="#main-content" class="skip-link" data-en="Skip to content" data-ar="انتقل للمحتوى">Skip to content</a>
 
-  <!-- PRELOADER -->
-  <div id="preloader">
-    <div class="preloader-content">
-      <div class="preloader-monogram">MG</div>
-      <div class="preloader-text" data-en="Loading Experience..." data-ar="جاري تحميل التجربة...">Loading Experience...</div>
+  <!-- FAST CINEMATIC INTRO CURTAIN (0.65s) -->
+  <div class="intro-curtain" id="intro-curtain" aria-hidden="true">
+    <div class="intro-inner">
+      <div class="intro-ring"></div>
+      <span class="intro-mark">MG</span>
     </div>
   </div>
 
-  <!-- FLOATING PILL NAVBAR -->
-  <div class="navbar-wrapper">
-    <nav class="navbar" id="navbar">
-      <a href="#hero" class="nav-brand" aria-label="Mohamed Gomaa Home">
-        <div class="brand-monogram">MG</div>
-        <div class="brand-text">
-          <span class="brand-title">Mohamed Gomaa</span>
-          <span class="brand-subtitle" data-en="Data Analyst" data-ar="محلل بيانات">Data Analyst</span>
-        </div>
+  <!-- LIVE ANIMATED AMBIENT BACKDROP -->
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="aurora-orb orb-1"></div>
+    <div class="aurora-orb orb-2"></div>
+    <div class="aurora-orb orb-3"></div>
+    <div class="bg-grid"></div>
+    <div class="cursor-glow" id="cursor-glow"></div>
+  </div>
+
+  <!-- SCROLL PROGRESS BAR -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- FLOATING GLASS NAVBAR -->
+  <header class="site-header" id="site-header">
+    <div class="nav-pill">
+      <a href="#hero" class="brand" aria-label="Mohamed Gomaa Home">
+        <span class="brand-badge">MG</span>
+        <span class="brand-text">
+          <strong>Mohamed Gomaa</strong>
+          <small data-en="Data &amp; Aviation BI" data-ar="بيانات وذكاء أعمال الطيران">Data &amp; Aviation BI</small>
+        </span>
       </a>
 
-      <ul class="nav-menu" id="nav-menu">
-        <li><a href="#hero" class="nav-link active" data-en="Home" data-ar="الرئيسية">Home</a></li>
-        <li><a href="#about" class="nav-link" data-en="About" data-ar="عني">About</a></li>
-        <li><a href="#services" class="nav-link" data-en="Services" data-ar="خدماتي">Services</a></li>
-        <li><a href="#projects" class="nav-link" data-en="Projects" data-ar="المشاريع">Projects</a></li>
-        <li><a href="#skills" class="nav-link" data-en="Skills" data-ar="المهارات">Skills</a></li>
-        <li><a href="#contact" class="nav-link" data-en="Contact" data-ar="تواصل">Contact</a></li>
-      </ul>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <a href="#hero" class="nav-link active" data-en="Home" data-ar="الرئيسية">Home</a>
+        <a href="#about" class="nav-link" data-en="About" data-ar="عني">About</a>
+        <a href="#projects" class="nav-link" data-en="Projects" data-ar="المشاريع">Projects</a>
+        <a href="#services" class="nav-link" data-en="Services" data-ar="خدماتي">Services</a>
+        <a href="#skills" class="nav-link" data-en="Skills" data-ar="المهارات">Skills</a>
+        <a href="#contact" class="nav-link" data-en="Contact" data-ar="تواصل">Contact</a>
+      </nav>
 
       <div class="nav-actions">
-        <button class="lang-pill-btn" id="lang-toggle" aria-label="Toggle Language">
-          <i class="fas fa-globe"></i>
+        <button type="button" class="lang-btn" id="lang-toggle" aria-label="Switch Language">
           <span id="lang-label">AR</span>
         </button>
-        <button class="nav-toggle" id="nav-toggle" aria-label="Open Mobile Menu">
-          <span></span>
-          <span></span>
-          <span></span>
+        <a href="assets/docs/Mohamed_Gomaa_CV_Updated.pdf" download="Mohamed_Gomaa_CV.pdf" class="nav-cv-btn" data-en="CV" data-ar="السيرة">CV ↓</a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span><span></span><span></span>
         </button>
       </div>
-    </nav>
-  </div>
-
-  <!-- HERO SECTION -->
-  <section class="hero-section" id="hero">
-    <canvas id="hero-canvas"></canvas>
-    <div class="container hero-grid">
-      
-      <!-- Left Column: Hero Text -->
-      <div class="hero-text reveal">
-        <p class="hero-greeting" data-en="Hi, I am" data-ar="مرحباً، أنا">Hi, I am</p>
-        <h1 class="hero-name">Mohamed Gomaa</h1>
-        
-        <div class="hero-role-wrapper">
-          <span class="static-tag">(</span>
-          <span class="typing-text">Data Analyst</span>
-          <span class="cursor">|</span>
-          <span class="static-tag">)</span>
-        </div>
-
-        <p class="hero-description" data-en="Software Engineering graduate with a strong analytical focus. Transforming multi-million row transactional datasets into high-impact business intelligence solutions with SQL Server, Power BI, and Python." data-ar="خريج هندسة برمجيات متخصص في تحليل البيانات وذكاء الأعمال. أعمل على تحويل مجموعات البيانات الضخمة والمعقدة إلى قرارات استراتيجية ولوحات تحكم تفاعلية عبر SQL Server و Power BI و Python.">
-          Software Engineering graduate with a strong analytical focus. Transforming multi-million row transactional datasets into high-impact business intelligence solutions with SQL Server, Power BI, and Python.
-        </p>
-
-        <!-- Social Icons Row -->
-        <div class="social-links">
-          <a href="https://www.linkedin.com/in/mohamed-gomaa-b405582a9" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
-            <i class="fab fa-linkedin-in"></i>
-          </a>
-          <a href="https://github.com/MohamedGomaa11111" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">
-            <i class="fab fa-github"></i>
-          </a>
-          <a href="mailto:mohamed.gomaa.da@gmail.com" class="social-btn" aria-label="Email">
-            <i class="fas fa-envelope"></i>
-          </a>
-          <a href="https://wa.me/201032174365" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="WhatsApp">
-            <i class="fab fa-whatsapp"></i>
-          </a>
-        </div>
-
-        <!-- Hero Action Buttons -->
-        <div class="hero-cta">
-          <a href="mailto:mohamed.gomaa.da@gmail.com" class="btn-primary" data-en="Hire Me" data-ar="وظفني">
-            <i class="fas fa-paper-plane"></i>
-            <span>Hire Me</span>
-          </a>
-          <a href="assets/docs/Mohamed_Gomaa_Data_Analyst_CV.pdf" target="_blank" class="btn-secondary" data-en="Download CV" data-ar="تحميل السيرة الذاتية">
-            <i class="fas fa-download"></i>
-            <span>Download CV</span>
-          </a>
-        </div>
-      </div>
-
-      <!-- Right Column: Neon Framed Profile Photo -->
-      <div class="hero-photo-wrapper reveal">
-        <div class="photo-frame-container" id="hero-photo-card">
-          <div class="orbital-dot"></div>
-          <div class="photo-frame-inner">
-            <img src="assets/images/mohamed-gomaa.jpg" alt="Mohamed Gomaa" class="hero-profile-img">
-          </div>
-          <div class="glass-badge-specialist">
-            <i class="fas fa-chart-line"></i>
-            <span data-en="Data & BI Specialist" data-ar="متخصص بيانات وذكاء أعمال">Data & BI Specialist</span>
-          </div>
-        </div>
-      </div>
-
     </div>
-  </section>
 
-  <!-- ABOUT & EDUCATION SECTION -->
-  <section class="section" id="about">
-    <div class="container">
-      
-      <div class="section-header reveal">
-        <span class="section-tag" data-en="Background & Expertise" data-ar="الخلفية والخبرات">Background & Expertise</span>
-        <h2 class="section-title" data-en="Engineering Foundations, Analytical Precision" data-ar="أسس هندسية، ودقة تحليلية">Engineering Foundations, Analytical Precision</h2>
-        <p class="section-subtitle" data-en="Bridging technical database architecture with actionable business value." data-ar="ربط البنية التقنية لقواعد البيانات بالقيمة التجارية الفعلية.">Bridging technical database architecture with actionable business value.</p>
-      </div>
-
-      <div class="about-grid">
-        
-        <!-- Left: Graduation Photo -->
-        <div class="about-photo-wrapper reveal">
-          <div class="about-photo-inner">
-            <img src="assets/images/graduation-project.jpg" alt="Mohamed Gomaa - Graduation Project" class="about-grad-img">
-            <div class="about-grad-overlay">
-              <div class="grad-badge-icon">
-                <i class="fas fa-graduation-cap"></i>
-              </div>
-              <div>
-                <div class="grad-badge-title" data-en="B.Sc. Software Engineering" data-ar="بكالوريوس هندسة البرمجيات">B.Sc. Software Engineering</div>
-                <div class="grad-badge-sub" data-en="AASTMT • Excellent with High Honors (A+)" data-ar="الأكاديمية العربية (AASTMT) • امتياز مع مرتبة الشرف">AASTMT • Excellent with High Honors (A+)</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right: Bio & Highlights -->
-        <div class="about-content reveal">
-          <p class="about-lead" data-en="I am a Data Analyst with a rigorous Software Engineering background from the Arab Academy for Science, Technology & Maritime Transport (AASTMT)." data-ar="أنا محلل بيانات بخلفية هندسية رصينة من الأكاديمية العربية للعلوم والتكنولوجيا والنقل البحري (AASTMT).">
-            I am a Data Analyst with a rigorous Software Engineering background from the Arab Academy for Science, Technology & Maritime Transport (AASTMT).
-          </p>
-
-          <p class="about-text" data-en="My engineering training provides me with deep structural intuition: I don't just drag and drop charts, I understand query execution plans, dimensional schema normalization, pre-aggregation architectures, and statistical outlier treatment. My graduation project, SmartWholesale Network (SWN), tackled algorithmic pricing and supply-chain logistics for the Egyptian wholesale trade." data-ar="تمنحني خلفيتي في هندسة البرمجيات فهماً عميقاً لهيكلة البيانات: أنا لا أكتفي بإنشاء الرسوم البيانية، بل أفهم خطط تنفيذ الاستعلامات، وتطبيع النماذج البعدية، وتجنب تضخم العمليات عبر Multi-CTEs، والمعالجة الإحصائية للقيم الشاذة.">
-            My engineering training provides me with deep structural intuition: I don't just drag and drop charts, I understand query execution plans, dimensional schema normalization, pre-aggregation architectures, and statistical outlier treatment. My graduation project, SmartWholesale Network (SWN), tackled algorithmic pricing and supply-chain logistics for the Egyptian wholesale trade.
-          </p>
-
-          <div class="about-cards-row">
-            <div class="info-card">
-              <div class="info-card-header">
-                <i class="fas fa-award"></i>
-                <div class="info-card-title" data-en="Professional Training" data-ar="التدريب المهني">Professional Training</div>
-              </div>
-              <div class="info-card-body" data-en="DEPI Advanced Data Analysis • NTI Data Analytics & Freelancing • ITI T-SQL & Relational Design" data-ar="مبادرة بُناة مصر الرقمية (DEPI) • معهد NTI • معهد تكنولوجيا المعلومات ITI">
-                DEPI Advanced Data Analysis • NTI Data Analytics & Freelancing • ITI T-SQL & Relational Design
-              </div>
-            </div>
-
-            <div class="info-card">
-              <div class="info-card-header">
-                <i class="fas fa-bullseye"></i>
-                <div class="info-card-title" data-en="Core Philosophy" data-ar="فلسفتي في العمل">Core Philosophy</div>
-              </div>
-              <div class="info-card-body" data-en="Zero calculation distortion. Scalable star schemas, clean DAX, and insights that directly increase margins or eliminate operational waste." data-ar="دقة حسابية 100%. نماذج Star Schema قابلة للتوسع، مقاييس DAX نقية، ورؤى تزيد الأرباح وتقلل الهدر التشغيلي.">
-                Zero calculation distortion. Scalable star schemas, clean DAX, and insights that directly increase margins or eliminate operational waste.
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- KPI Counters Row -->
-      <div class="kpi-counters-grid">
-        <div class="kpi-card reveal">
-          <div class="kpi-number-wrap">
-            <span class="kpi-number counter" data-target="14.9">0</span>
-            <span class="kpi-suffix">M+</span>
-          </div>
-          <div class="kpi-label" data-en="Trips Analyzed" data-ar="رحلة تم تحليلها">Trips Analyzed</div>
-        </div>
-
-        <div class="kpi-card reveal">
-          <div class="kpi-number-wrap">
-            <span class="kpi-number counter" data-target="40">0</span>
-            <span class="kpi-suffix">M+</span>
-          </div>
-          <div class="kpi-label" data-en="Attendees Modeled" data-ar="حاضر تم نمذجتهم">Attendees Modeled</div>
-        </div>
-
-        <div class="kpi-card reveal">
-          <div class="kpi-number-wrap">
-            <span class="kpi-number counter" data-target="2.85">0</span>
-            <span class="kpi-suffix">M EGP</span>
-          </div>
-          <div class="kpi-label" data-en="Revenue Tracked" data-ar="إيرادات تم تتبعها">Revenue Tracked</div>
-        </div>
-
-        <div class="kpi-card reveal">
-          <div class="kpi-number-wrap">
-            <span class="kpi-number counter" data-target="11">0</span>
-            <span class="kpi-suffix">+</span>
-          </div>
-          <div class="kpi-label" data-en="Delivered Projects" data-ar="مشاريع منجزة">Delivered Projects</div>
-        </div>
-      </div>
-
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <nav class="mobile-nav">
+        <a href="#hero" class="mobile-link" data-en="Home" data-ar="الرئيسية">Home</a>
+        <a href="#about" class="mobile-link" data-en="About &amp; Photos" data-ar="عني والصور">About &amp; Photos</a>
+        <a href="#projects" class="mobile-link" data-en="All 14 Projects" data-ar="جميع المشاريع (14)">All 14 Projects</a>
+        <a href="#services" class="mobile-link" data-en="Services" data-ar="خدماتي">Services</a>
+        <a href="#skills" class="mobile-link" data-en="Skills &amp; Tools" data-ar="المهارات والأدوات">Skills &amp; Tools</a>
+        <a href="#contact" class="mobile-link" data-en="Contact" data-ar="تواصل معي">Contact</a>
+      </nav>
+      <a href="assets/docs/Mohamed_Gomaa_CV_Updated.pdf" download="Mohamed_Gomaa_CV.pdf" class="btn btn-gold btn-block" data-en="Download Latest CV" data-ar="تحميل السيرة الذاتية">Download Latest CV</a>
     </div>
-  </section>
+  </header>
 
-  <!-- SERVICES SECTION (Reference 3 Aesthetic) -->
-  <section class="section" id="services">
-    <div class="container">
-      
-      <div class="section-header reveal">
-        <span class="section-tag" data-en="What I Do" data-ar="مجالات تخصصي">What I Do</span>
-        <h2 class="section-title" data-en="Data & Analytics Solutions" data-ar="حلول البيانات وذكاء الأعمال">Data & Analytics Solutions</h2>
-        <p class="section-subtitle" data-en="Specialized analytical capabilities built to solve complex organizational challenges." data-ar="قدرات تحليلية متخصصة مصممة لحل أعقد التحديات التشغيلية والتجارية.">Specialized analytical capabilities built to solve complex organizational challenges.</p>
+  <main id="main-content">
+
+    <!-- ================================================================
+         CINEMATIC HERO SECTION — HUGE PROMINENT PORTRAIT + MOTION
+         ================================================================ -->
+    <section class="hero" id="hero">
+      <canvas id="hero-particles" aria-hidden="true"></canvas>
+
+      <div class="container hero-grid">
+        <!-- Left Copy Column -->
+        <div class="hero-copy">
+          <div class="hero-pill reveal-hero" style="--d: 0.1s;">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-en="Available for Data Analyst &amp; BI Roles" data-ar="متاح لوظائف تحليل البيانات وذكاء الأعمال">Available for Data Analyst &amp; BI Roles</span>
+          </div>
+
+          <h1 class="hero-title reveal-hero" style="--d: 0.2s;">
+            <span class="title-hi" data-en="Mohamed Gomaa" data-ar="محمد جمعة">Mohamed Gomaa</span>
+            <span class="title-gradient" data-en="Building High-Impact" data-ar="أبني منظومات">Building High-Impact</span>
+            <span class="title-role-line">
+              <span class="typing-text" id="typing-text">Aviation BI Systems</span>
+              <span class="typing-cursor" aria-hidden="true">|</span>
+            </span>
+          </h1>
+
+          <p class="hero-desc reveal-hero" style="--d: 0.3s;" data-en="Software Engineering graduate (AASTMT) turning massive operational datasets — 38.9M airline tickets, 496K FAA safety logs, and 14.9M+ metro trips — into executive Power BI, SQL Server, and Machine Learning command centers." data-ar="خريج هندسة برمجيات (AASTMT) أحوّل البيانات الضخمة — 38.9 مليون تذكرة طيران، 496 ألف سجل أعطال FAA، وأكثر من 14.9 مليون رحلة مترو — إلى مراكز قيادة تنفيذية بـ Power BI و SQL Server وتعلم الآلة.">
+            Software Engineering graduate (AASTMT) turning massive operational datasets — 38.9M airline tickets, 496K FAA safety logs, and 14.9M+ metro trips — into executive Power BI, SQL Server, and Machine Learning command centers.
+          </p>
+
+          <div class="hero-cta-row reveal-hero" style="--d: 0.4s;">
+            <a href="#projects" class="btn btn-gold" data-en="Explore All 14 Projects" data-ar="استكشف 14 مشروعاً">
+              <span>Explore All 14 Projects</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="assets/docs/Mohamed_Gomaa_CV_Updated.pdf" download="Mohamed_Gomaa_CV.pdf" class="btn btn-glass" data-en="Download CV" data-ar="تحميل السيرة الذاتية">
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5V10.5M8 10.5L4.5 7M8 10.5L11.5 7M2.5 13H13.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span>Download CV</span>
+            </a>
+          </div>
+
+          <div class="hero-socials reveal-hero" style="--d: 0.5s;">
+            <a href="https://www.linkedin.com/in/mohamed-gomaa-b405582a9" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+            <a href="https://github.com/MohamedGomaa11111" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="GitHub">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+            </a>
+            <a href="mailto:mohamed.gomaa.da@gmail.com" class="icon-btn" aria-label="Email">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            </a>
+            <a href="https://wa.me/201032174365" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="WhatsApp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right MASSIVE Portrait Showcase -->
+        <div class="hero-portrait-stage reveal-hero" style="--d: 0.25s;">
+          <div class="portrait-tilt-card" id="hero-tilt-card">
+            <div class="portrait-conic-glow" aria-hidden="true"></div>
+            <div class="portrait-frame-large">
+              <img
+                src="assets/images/optimized/photo_graduation_gown.webp"
+                alt="Mohamed Gomaa — Graduation Portrait"
+                class="hero-main-photo active"
+                id="hero-photo-main"
+                width="765"
+                height="996"
+                fetchpriority="high"
+              >
+              <div class="portrait-bottom-fade" aria-hidden="true"></div>
+            </div>
+
+            <!-- Floating Animated Metric Chips -->
+            <div class="float-chip chip-top-left" aria-hidden="true">
+              <span class="chip-val">$15.59B</span>
+              <span class="chip-lbl">Aviation Rev</span>
+            </div>
+            <div class="float-chip chip-mid-right" aria-hidden="true">
+              <span class="chip-val">38.9M</span>
+              <span class="chip-lbl">BTS Tickets</span>
+            </div>
+            <div class="float-chip chip-bottom-left" aria-hidden="true">
+              <span class="chip-val">14</span>
+              <span class="chip-lbl">Case Studies</span>
+            </div>
+          </div>
+        </div>
       </div>
 
-      <div class="services-grid">
-        
-        <!-- Service 1 -->
-        <div class="service-card reveal">
-          <div class="service-icon-box"><i class="fas fa-chart-pie"></i></div>
-          <h3 class="service-title" data-en="Data Analysis & EDA" data-ar="تحليل البيانات والاستكشاف (EDA)">Data Analysis & EDA</h3>
-          <p class="service-desc" data-en="Rigorous exploratory data analysis uncovering hidden distributions, multi-variable correlations, and anomalous spikes in commercial datasets." data-ar="استكشاف وتدقيق عميق لمجموعات البيانات لكشف الأنماط الخفية، التوزيعات الإحصائية، والعلاقات الارتباطية.">
-            Rigorous exploratory data analysis uncovering hidden distributions, multi-variable correlations, and anomalous spikes in commercial datasets.
-          </p>
+      <!-- Kinetic Infinite Marquee Strip -->
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+          <span>$15.59B AVIATION REVENUE</span><i>◆</i>
+          <span>38.9M BTS DB1C TICKETS</span><i>◆</i>
+          <span>$278.34M ML UPLIFT</span><i>◆</i>
+          <span>496K FAA SAFETY DEFECTS</span><i>◆</i>
+          <span>14.9M+ METRO TRIPS</span><i>◆</i>
+          <span>2.85M EGP B.LABAN</span><i>◆</i>
+          <span>POWER BI PBIP &amp; TMDL</span><i>◆</i>
+          <span>SQL SERVER T-SQL</span><i>◆</i>
+          <span>PYTHON &amp; PYARROW</span><i>◆</i>
+          <span>SCIKIT-LEARN HGBR</span><i>◆</i>
+          <span>$15.59B AVIATION REVENUE</span><i>◆</i>
+          <span>38.9M BTS DB1C TICKETS</span><i>◆</i>
+          <span>$278.34M ML UPLIFT</span><i>◆</i>
+          <span>496K FAA SAFETY DEFECTS</span><i>◆</i>
+          <span>14.9M+ METRO TRIPS</span><i>◆</i>
+          <span>2.85M EGP B.LABAN</span><i>◆</i>
+          <span>POWER BI PBIP &amp; TMDL</span><i>◆</i>
+          <span>SQL SERVER T-SQL</span><i>◆</i>
+          <span>PYTHON &amp; PYARROW</span><i>◆</i>
+          <span>SCIKIT-LEARN HGBR</span><i>◆</i>
         </div>
-
-        <!-- Service 2 -->
-        <div class="service-card reveal">
-          <div class="service-icon-box"><i class="fas fa-desktop"></i></div>
-          <h3 class="service-title" data-en="Interactive Power BI Dashboards" data-ar="لوحات تحكم Power BI التفاعلية">Interactive Power BI Dashboards</h3>
-          <p class="service-desc" data-en="Executive-ready BI cockpits featuring synchronized slicers, drill-through hierarchies, dynamic tooltips, and tailored dark aesthetics." data-ar="تصميم وبناء لوحات تحكم تنفيذية متقدمة بأسلوب بصري مريح، ومقاييس أداء فورية وتفرع تحليلي تفاعلي.">
-            Executive-ready BI cockpits featuring synchronized slicers, drill-through hierarchies, dynamic tooltips, and tailored dark aesthetics.
-          </p>
-        </div>
-
-        <!-- Service 3 -->
-        <div class="service-card reveal">
-          <div class="service-icon-box"><i class="fas fa-database"></i></div>
-          <h3 class="service-title" data-en="Database Engineering & SQL" data-ar="هندسة قواعد البيانات و SQL المتقدم">Database Engineering & SQL</h3>
-          <p class="service-desc" data-en="High-performance T-SQL querying utilizing Multi-CTEs, LAG() window functions, and indexing to eliminate fan-out risks across millions of rows." data-ar="كتابة استعلامات T-SQL معقدة باستخدام Multi-CTEs والدوال النافذية لمنع أخطاء التكرار وتحليل سلاسل التأخير.">
-            High-performance T-SQL querying utilizing Multi-CTEs, LAG() window functions, and indexing to eliminate fan-out risks across millions of rows.
-          </p>
-        </div>
-
-        <!-- Service 4 -->
-        <div class="service-card reveal">
-          <div class="service-icon-box"><i class="fas fa-broom"></i></div>
-          <h3 class="service-title" data-en="Automated Data Cleaning & ETL" data-ar="تنظيف البيانات وأتمتة مسارات ETL">Automated Data Cleaning & ETL</h3>
-          <p class="service-desc" data-en="Engineering resilient ingestion pipelines via Power Query and Python: type casting, null normalization, duplicate removal, and outlier capping." data-ar="بناء مسارات استيراد وتجهيز قوية للبيانات باستخدام Power Query و Python ومعالجة القيم المفقودة والشاذة.">
-            Engineering resilient ingestion pipelines via Power Query and Python: type casting, null normalization, duplicate removal, and outlier capping.
-          </p>
-        </div>
-
-        <!-- Service 5 -->
-        <div class="service-card reveal">
-          <div class="service-icon-box"><i class="fas fa-tachometer-alt"></i></div>
-          <h3 class="service-title" data-en="KPI Engineering & Forecasting" data-ar="هندسة مؤشرات الأداء (KPIs) والتنبؤ">KPI Engineering & Forecasting</h3>
-          <p class="service-desc" data-en="Formulating business metrics (AOV, CAC, Churn Velocity, Run-Rate) and modeling temporal trends against strategic fiscal targets." data-ar="صياغة وتتبع مؤشرات الأداء الحيوية (متوسط قيمة الطلب، معدلات التسرب، سرعة التشغيل) مقارنة بالأهداف.">
-            Formulating business metrics (AOV, CAC, Churn Velocity, Run-Rate) and modeling temporal trends against strategic fiscal targets.
-          </p>
-        </div>
-
-        <!-- Service 6 -->
-        <div class="service-card reveal">
-          <div class="service-icon-box"><i class="fab fa-python"></i></div>
-          <h3 class="service-title" data-en="Python Data Science" data-ar="علوم البيانات وتطوير بايثون">Python Data Science</h3>
-          <p class="service-desc" data-en="Vectorized data transformations with Pandas and NumPy, paired with publication-quality visualizations using Matplotlib and Seaborn." data-ar="معالجة البيانات الموجهة عالية السرعة باستخدام Pandas و NumPy، ورسم مخططات احترافية عبر Matplotlib و Seaborn.">
-            Vectorized data transformations with Pandas and NumPy, paired with publication-quality visualizations using Matplotlib and Seaborn.
-          </p>
-        </div>
-
-        <!-- Service 7 -->
-        <div class="service-card reveal">
-          <div class="service-icon-box"><i class="fas fa-file-invoice-dollar"></i></div>
-          <h3 class="service-title" data-en="Business & Commercial Insights" data-ar="التقارير التنفيذية والتحليل التجاري">Business & Commercial Insights</h3>
-          <p class="service-desc" data-en="Translating complex analytics into structured C-level executive memos, isolating profit margin leaks, and prioritizing growth opportunities." data-ar="تحويل الأرقام الجافة إلى تقارير استراتيجية واضحة للإدارة التنفيذية تكشف هوامش الربح وفرص النمو.">
-            Translating complex analytics into structured C-level executive memos, isolating profit margin leaks, and prioritizing growth opportunities.
-          </p>
-        </div>
-
-        <!-- Service 8 -->
-        <div class="service-card reveal">
-          <div class="service-icon-box"><i class="fas fa-robot"></i></div>
-          <h3 class="service-title" data-en="AI-Powered Analytics & Apps" data-ar="تطبيقات الذكاء الاصطناعي لتحليل البيانات">AI-Powered Analytics & Apps</h3>
-          <p class="service-desc" data-en="Building conversational Text-to-Chart applications using Google Gemini API, Streamlit, and Plotly with full Arabic & English support." data-ar="تطوير أدوات ذكية تتيح الاستعلام باللغة الطبيعية (عربي وإنجليزي) وتوليد الرسوم البيانية التفاعلية فورياً.">
-            Building conversational Text-to-Chart applications using Google Gemini API, Streamlit, and Plotly with full Arabic & English support.
-          </p>
-        </div>
-
-        <!-- Service 9 -->
-        <div class="service-card reveal">
-          <div class="service-icon-box"><i class="fas fa-project-diagram"></i></div>
-          <h3 class="service-title" data-en="Dimensional Modeling & DAX" data-ar="النمذجة البعدية ومقاييس DAX">Dimensional Modeling & DAX</h3>
-          <p class="service-desc" data-en="Designing normalized Star Schemas with strict 1:* filter propagation, avoiding bi-directional traps, and formulating complex DAX time intelligence." data-ar="بناء نماذج Star Schema نقية مع توجيه دقيق لتدفق الفلاتر وصياغة مقاييس DAX المتقدمة (Time Intelligence).">
-            Designing normalized Star Schemas with strict 1:* filter propagation, avoiding bi-directional traps, and formulating complex DAX time intelligence.
-          </p>
-        </div>
-
       </div>
+    </section>
 
-    </div>
-  </section>
-
-  <!-- FEATURED PROJECTS SECTION (ALL 11 PROJECTS) -->
-  <section class="section" id="projects">
-    <div class="container">
-      
-      <div class="section-header reveal">
-        <span class="section-tag" data-en="Portfolio Showcase" data-ar="معرض الأعمال">Portfolio Showcase</span>
-        <h2 class="section-title" data-en="Featured Analytics Projects" data-ar="أبرز المشاريع التحليلية">Featured Analytics Projects</h2>
-        <p class="section-subtitle" data-en="Explore real-world case studies spanning massive datasets, relational databases, and enterprise BI." data-ar="استكشف دراسات حالة عملية تغطي بيانات ضخمة وقواعد بيانات علائقية وحلول ذكاء أعمال مؤسسية.">Explore real-world case studies spanning massive datasets, relational databases, and enterprise BI.</p>
+    <!-- ================================================================
+         ANIMATED KPI BAR
+         ================================================================ -->
+    <section class="stats-section" id="stats">
+      <div class="container stats-grid">
+        <div class="stat-glass spotlight-card reveal">
+          <div class="stat-num"><span class="counter" data-target="38.9" data-decimals="1">0</span><em>M</em></div>
+          <div class="stat-lbl" data-en="Airline Tickets Modeled" data-ar="تذكرة طيران مُنمذَجة">Airline Tickets Modeled</div>
+        </div>
+        <div class="stat-glass spotlight-card reveal">
+          <div class="stat-num">$<span class="counter" data-target="15.59" data-decimals="2">0</span><em>B</em></div>
+          <div class="stat-lbl" data-en="Aviation Revenue Audited" data-ar="إيرادات طيران مدقّقة">Aviation Revenue Audited</div>
+        </div>
+        <div class="stat-glass spotlight-card reveal">
+          <div class="stat-num"><span class="counter" data-target="496" data-decimals="0">0</span><em>K</em></div>
+          <div class="stat-lbl" data-en="FAA Safety Defects" data-ar="سجل أعطال طيران FAA">FAA Safety Defects</div>
+        </div>
+        <div class="stat-glass spotlight-card reveal">
+          <div class="stat-num"><span class="counter" data-target="14.9" data-decimals="1">0</span><em>M+</em></div>
+          <div class="stat-lbl" data-en="Metro Transit Logs" data-ar="رحلة مترو محلّلة">Metro Transit Logs</div>
+        </div>
       </div>
+    </section>
 
-      <!-- Category Filter Tabs -->
-      <div class="filter-tabs reveal">
-        <button class="filter-btn active" data-filter="all" data-en="All Projects" data-ar="جميع المشاريع">All Projects</button>
-        <button class="filter-btn" data-filter="powerbi">Power BI</button>
-        <button class="filter-btn" data-filter="sql">SQL Server</button>
-        <button class="filter-btn" data-filter="python">Python</button>
-        <button class="filter-btn" data-filter="ai" data-en="AI & Apps" data-ar="تطبيقات وذكاء اصطناعي">AI & Apps</button>
+    <!-- ================================================================
+         ABOUT & MASSIVE DUAL-PHOTO GALLERY (GRADUATION GOWN + SWN POSTER)
+         ================================================================ -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-badge" data-en="PROFILE &amp; JOURNEY" data-ar="النبذة والرحلة">PROFILE &amp; JOURNEY</span>
+          <h2 class="section-title" data-en="Software Engineering Roots, Executive Analytics Impact" data-ar="جذور هندسة البرمجيات، وأثر تحليلي تنفيذي">Software Engineering Roots, Executive Analytics Impact</h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- SINGLE PROMINENT MIRROR PORTRAIT -->
+          <div class="about-gallery-single reveal">
+            <figure class="gallery-photo-card photo-single spotlight-card">
+              <img src="assets/images/optimized/photo_personal_hero.webp" alt="Mohamed Gomaa — Personal Photo" loading="lazy" width="585" height="631">
+              <figcaption>
+                <span class="cap-tag" data-en="MOHAMED GOMAA" data-ar="محمد جمعة">MOHAMED GOMAA</span>
+                <strong data-en="Data &amp; BI Analyst · AASTMT" data-ar="محلل بيانات وذكاء أعمال · AASTMT">Data &amp; BI Analyst · AASTMT</strong>
+              </figcaption>
+            </figure>
+          </div>
+
+          <!-- Story & Credentials -->
+          <div class="about-content reveal">
+            <p class="about-lead" data-en="I don’t just build charts — I engineer end-to-end decision platforms. From 38.9M-row PyArrow pipelines and SQL Server Star Schemas to 6-page PBIP Power BI cockpits and ML fair-fare models." data-ar="لا أكتفي برسم الرسوم البيانية — بل أصمم منصات اتخاذ قرار متكاملة: من مسارات PyArrow لـ 38.9 مليون سجل ومستودعات SQL Server إلى لوحات Power BI PBIP ونماذج تعلم الآلة.">
+              I don’t just build charts — I engineer end-to-end decision platforms. From 38.9M-row PyArrow pipelines and SQL Server Star Schemas to 6-page PBIP Power BI cockpits and ML fair-fare models.
+            </p>
+
+            <p class="about-text" data-en="Graduating in Software Engineering from the Arab Academy for Science, Technology &amp; Maritime Transport (AASTMT) gave me a deep architectural advantage. My graduation project, SmartWholesale Network (SWN), modeled a 12-entity PostgreSQL B2B supply chain and slashed ingestion latency from 15 minutes to 1.2 seconds (Grade: A+)." data-ar="دراستي لهندسة البرمجيات في الأكاديمية العربية (AASTMT) منحتني ميزة معمارية قوية. صممت في مشروع التخرج SmartWholesale Network قاعدة بيانات PostgreSQL من 12 كياناً قلّصت زمن الإدخال من 15 دقيقة إلى 1.2 ثانية (تقدير A+).">
+              Graduating in Software Engineering from the Arab Academy for Science, Technology &amp; Maritime Transport (AASTMT) gave me a deep architectural advantage. My graduation project, SmartWholesale Network (SWN), modeled a 12-entity PostgreSQL B2B supply chain and slashed ingestion latency from 15 minutes to 1.2 seconds (Grade: A+).
+            </p>
+
+            <div class="timeline-list">
+              <div class="timeline-item spotlight-card">
+                <span class="tl-badge">AASTMT</span>
+                <div>
+                  <strong data-en="B.Sc. Software Engineering (2022–2026)" data-ar="بكالوريوس هندسة البرمجيات (2022–2026)">B.Sc. Software Engineering (2022–2026)</strong>
+                  <p data-en="SWN Graduation Project — Excellent with High Honors (A+)" data-ar="مشروع التخرج SWN — امتياز مع مرتبة الشرف (A+)">SWN Graduation Project — Excellent with High Honors (A+)</p>
+                </div>
+              </div>
+              <div class="timeline-item spotlight-card">
+                <span class="tl-badge">TIEC</span>
+                <div>
+                  <strong data-en="Advanced Data Analysis Track &amp; Hackathon" data-ar="مسار تحليل البيانات المتقدم وهاكاثون TIEC">Advanced Data Analysis Track &amp; Hackathon</strong>
+                  <p data-en="Query optimization, ETL pipelines &amp; rapid dashboard prototyping" data-ar="تحسين الاستعلامات ومسارات ETL وبناء اللوحات السريعة">Query optimization, ETL pipelines &amp; rapid dashboard prototyping</p>
+                </div>
+              </div>
+              <div class="timeline-item spotlight-card">
+                <span class="tl-badge">NTI</span>
+                <div>
+                  <strong data-en="Data Analytics &amp; Freelancing" data-ar="تحليل البيانات والعمل الحر">Data Analytics &amp; Freelancing</strong>
+                  <p data-en="Applied SQL Server, Power BI delivery &amp; executive storytelling" data-ar="تطبيقات SQL Server و Power BI وتسليم التقارير التنفيذية">Applied SQL Server, Power BI delivery &amp; executive storytelling</p>
+                </div>
+              </div>
+              <div class="timeline-item spotlight-card">
+                <span class="tl-badge">ITI</span>
+                <div>
+                  <strong data-en="Relational Database Design &amp; T-SQL" data-ar="تصميم قواعد البيانات العلائقية و T-SQL">Relational Database Design &amp; T-SQL</strong>
+                  <p data-en="3NF schema architecture &amp; advanced analytical querying" data-ar="معمارية 3NF والاستعلامات التحليلية المتقدمة">3NF schema architecture &amp; advanced analytical querying</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
+    </section>
 
-      <!-- Projects Grid -->
-      <div class="projects-grid" id="projects-grid">
-
-        <!-- Project 1: Cairo Metro -->
-        <div class="project-card reveal" data-category="sql" data-project="cairo_metro">
-          <div class="project-thumbnail">
-            <img src="assets/images/projects/cairo_metro/metro_preview.png" alt="Cairo Metro Operations Intelligence" loading="lazy">
-            <div class="project-thumbnail-overlay">
-              <button class="btn-open-case-study" data-project="cairo_metro">
-                <i class="fas fa-eye"></i> View Case Study
-              </button>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-category-tag">SQL & Operational Transit Analytics</div>
-            <h3 class="project-title">Cairo Metro Operations Intelligence</h3>
-            <p class="project-excerpt">
-              Analyzed 14.9M+ simulated trips across Cairo Metro corridors. Engineered Multi-CTE query architecture preventing Cartesian join fan-out, and modeled hourly delay cascades with LAG().
-            </p>
-            <div class="tech-badges-row">
-              <span class="tech-badge">SQL Server</span>
-              <span class="tech-badge">T-SQL</span>
-              <span class="tech-badge">Multi-CTEs</span>
-              <span class="tech-badge">LAG()</span>
-            </div>
-            <div class="project-footer-actions">
-              <span class="project-view-link" data-project="cairo_metro">Explore Study <i class="fas fa-arrow-right"></i></span>
-              <a href="https://github.com/MohamedGomaa11111/Cairo-Metro-Operations-Intelligence" target="_blank" rel="noopener noreferrer" class="project-github-icon" aria-label="GitHub Repo"><i class="fab fa-github"></i></a>
-            </div>
-          </div>
+    <!-- ================================================================
+         PROJECTS SHOWCASE — ALL 14 (AVIATION FLAGSHIPS FIRST!)
+         ================================================================ -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="section-badge" data-en="PORTFOLIO SHOWCASE" data-ar="معرض الأعمال">PORTFOLIO SHOWCASE</span>
+          <h2 class="section-title" data-en="14 End-to-End Analytics &amp; Aviation Platforms" data-ar="14 مشروعاً ومنصة تحليلية متكاملة">14 End-to-End Analytics &amp; Aviation Platforms</h2>
+          <p class="section-sub" data-en="Led by two flagship U.S. Aviation intelligence systems, Egypt Telecom forecasting, SQL Server investigations, Power BI suites, and AI apps." data-ar="تتصدرها منصتان رئيسيتان لذكاء الطيران الأمريكي، وتحليل الاتصالات المصري، ودراسات SQL Server و Power BI وتطبيقات الذكاء الاصطناعي.">
+            Led by two flagship U.S. Aviation intelligence systems, Egypt Telecom forecasting, SQL Server investigations, Power BI suites, and AI apps.
+          </p>
         </div>
 
-        <!-- Project 2: B.Laban -->
-        <div class="project-card reveal" data-category="powerbi" data-project="blaban">
-          <div class="project-thumbnail">
-            <img src="assets/images/projects/blaban/dashboard_preview.png" alt="B.Laban Operations Intelligence" loading="lazy">
-            <div class="project-thumbnail-overlay">
-              <button class="btn-open-case-study" data-project="blaban">
-                <i class="fas fa-eye"></i> View Case Study
-              </button>
-            </div>
+        <!-- Animated Sliding-Pill Filter Bar -->
+        <div class="filter-shell reveal">
+          <div class="filter-tabs" id="filter-tabs" role="tablist" aria-label="Filter projects by category">
+            <span class="filter-pill-indicator" id="filter-indicator" aria-hidden="true"></span>
           </div>
-          <div class="project-body">
-            <div class="project-category-tag">Power BI & Retail Operations</div>
-            <h3 class="project-title">B.Laban Operations Intelligence Suite</h3>
-            <p class="project-excerpt">
-              Enterprise retail analytics tracking 2.85M EGP revenue, monitoring 9.3 tons of kitchen food waste, and exposing branch stock-out vulnerabilities across omnichannel sales.
-            </p>
-            <div class="tech-badges-row">
-              <span class="tech-badge">Power BI</span>
-              <span class="tech-badge">SQL Server</span>
-              <span class="tech-badge">DAX</span>
-              <span class="tech-badge">Star Schema</span>
-            </div>
-            <div class="project-footer-actions">
-              <span class="project-view-link" data-project="blaban">Explore Study <i class="fas fa-arrow-right"></i></span>
-              <a href="https://github.com/MohamedGomaa11111/BLaban-Operations-Intelligence" target="_blank" rel="noopener noreferrer" class="project-github-icon" aria-label="GitHub Repo"><i class="fab fa-github"></i></a>
-            </div>
-          </div>
+          <div class="filter-count-label" id="filter-status" aria-live="polite"></div>
         </div>
 
-        <!-- Project 3: FIFA World Cup -->
-        <div class="project-card reveal" data-category="powerbi" data-project="fifa">
-          <div class="project-thumbnail">
-            <img src="assets/images/projects/fifa/dashboard_home.png" alt="FIFA World Cup Historical Analytics" loading="lazy">
-            <div class="project-thumbnail-overlay">
-              <button class="btn-open-case-study" data-project="fifa">
-                <i class="fas fa-eye"></i> View Case Study
-              </button>
-            </div>
+        <!-- Flagship Featured Tier (Aviation #01 & #02 + Metro + B.Laban + FIFA + Hajj) -->
+        <div class="tier-block" id="featured-tier">
+          <div class="tier-label">
+            <span data-en="FLAGSHIP COMMAND CENTERS &amp; CASE STUDIES" data-ar="المشاريع القيادية ومراكز القيادة">FLAGSHIP COMMAND CENTERS &amp; CASE STUDIES</span>
+            <em id="featured-count">06</em>
           </div>
-          <div class="project-body">
-            <div class="project-category-tag">Power BI & Data Modeling</div>
-            <h3 class="project-title">FIFA World Cup Historical Analytics (1930–2022)</h3>
-            <p class="project-excerpt">
-              Interactive 5-page Power BI analytics suite evaluating 92 years of tournament history, 964 matches, 2,720 goals, and 40M+ cumulative attendees built on a clean Star Schema.
-            </p>
-            <div class="tech-badges-row">
-              <span class="tech-badge">Power BI</span>
-              <span class="tech-badge">DAX</span>
-              <span class="tech-badge">Star Schema</span>
-              <span class="tech-badge">Python</span>
-            </div>
-            <div class="project-footer-actions">
-              <span class="project-view-link" data-project="fifa">Explore Study <i class="fas fa-arrow-right"></i></span>
-              <a href="https://github.com/MohamedGomaa11111/FIFA-World-Cup-Analysis-1930-2022" target="_blank" rel="noopener noreferrer" class="project-github-icon" aria-label="GitHub Repo"><i class="fab fa-github"></i></a>
-            </div>
-          </div>
+          <div class="featured-grid" id="featured-projects"></div>
         </div>
 
-        <!-- Project 4: Hajj Operations -->
-        <div class="project-card reveal" data-category="sql" data-project="hajj">
-          <div class="project-thumbnail">
-            <img src="assets/images/projects/hajj/01_route_bottlenecks.png" alt="Hajj Operations Intelligence" loading="lazy">
-            <div class="project-thumbnail-overlay">
-              <button class="btn-open-case-study" data-project="hajj">
-                <i class="fas fa-eye"></i> View Case Study
-              </button>
-            </div>
+        <!-- Archive / Specialized Tier -->
+        <div class="tier-block" id="archive-tier">
+          <div class="tier-label">
+            <span data-en="ADDITIONAL BI, PYTHON, ML &amp; AI PROJECTS" data-ar="مشاريع إضافية في BI و Python والذكاء الاصطناعي">ADDITIONAL BI, PYTHON, ML &amp; AI PROJECTS</span>
+            <em id="archive-count">08</em>
           </div>
-          <div class="project-body">
-            <div class="project-category-tag">SQL & Operational Bottleneck Discovery</div>
-            <h3 class="project-title">Hajj Operations Intelligence & Bottleneck Discovery</h3>
-            <p class="project-excerpt">
-              Advanced SQL case study diagnosing transit corridors, queue latencies, and emergency SLA breaches. Isolated corridors driving 81.5% of major transit delays with LAG().
-            </p>
-            <div class="tech-badges-row">
-              <span class="tech-badge">SQL Server</span>
-              <span class="tech-badge">T-SQL</span>
-              <span class="tech-badge">Window Functions</span>
-              <span class="tech-badge">SLA Analytics</span>
-            </div>
-            <div class="project-footer-actions">
-              <span class="project-view-link" data-project="hajj">Explore Study <i class="fas fa-arrow-right"></i></span>
-              <a href="https://github.com/MohamedGomaa11111/Hajj-Operations-Intelligence-SQL" target="_blank" rel="noopener noreferrer" class="project-github-icon" aria-label="GitHub Repo"><i class="fab fa-github"></i></a>
-            </div>
-          </div>
+          <div class="archive-grid" id="standard-projects"></div>
         </div>
 
-        <!-- Project 5: AI Data Analyst Pro -->
-        <div class="project-card reveal" data-category="ai" data-project="ai_analyst">
-          <div class="project-thumbnail">
-            <img src="assets/images/projects/ai_analyst/app_preview.png" alt="AI Data Analyst Pro" loading="lazy">
-            <div class="project-thumbnail-overlay">
-              <button class="btn-open-case-study" data-project="ai_analyst">
-                <i class="fas fa-eye"></i> View Case Study
-              </button>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-category-tag">Python & AI Applications</div>
-            <h3 class="project-title">AI Data Analyst Pro</h3>
-            <p class="project-excerpt">
-              Bilingual (Arabic & English) web app pairing automated data cleansing and IQR outlier treatment with Google Gemini AI for natural language conversational Text-to-Chart generation.
-            </p>
-            <div class="tech-badges-row">
-              <span class="tech-badge">Python</span>
-              <span class="tech-badge">Streamlit</span>
-              <span class="tech-badge">Google Gemini</span>
-              <span class="tech-badge">Plotly</span>
-            </div>
-            <div class="project-footer-actions">
-              <span class="project-view-link" data-project="ai_analyst">Explore Study <i class="fas fa-arrow-right"></i></span>
-              <a href="https://github.com/MohamedGomaa11111/ai-data-analyst" target="_blank" rel="noopener noreferrer" class="project-github-icon" aria-label="GitHub Repo"><i class="fab fa-github"></i></a>
-            </div>
-          </div>
+        <div class="projects-empty" id="projects-empty" hidden>
+          <p data-en="No projects match this filter." data-ar="لا توجد مشاريع مطابقة لهذا التصنيف.">No projects match this filter.</p>
+          <button type="button" class="btn btn-gold" id="reset-filter-btn" data-en="Show All 14 Projects" data-ar="عرض جميع المشاريع">Show All 14 Projects</button>
         </div>
-
-        <!-- Project 6: Global Cost of Living -->
-        <div class="project-card reveal" data-category="python" data-project="cost_of_living">
-          <div class="project-thumbnail">
-            <img src="assets/images/projects/cost_of_living/cost_of_living_chart_1.png" alt="Global Cost of Living Crisis" loading="lazy">
-            <div class="project-thumbnail-overlay">
-              <button class="btn-open-case-study" data-project="cost_of_living">
-                <i class="fas fa-eye"></i> View Case Study
-              </button>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-category-tag">Python & Statistical EDA</div>
-            <h3 class="project-title">Global Cost of Living Crisis 2026 Analysis</h3>
-            <p class="project-excerpt">
-              Multivariate statistical analysis across 190+ countries and 500+ cities using Pandas, NumPy, and 9 customized publication-grade charts generated with Matplotlib and Seaborn.
-            </p>
-            <div class="tech-badges-row">
-              <span class="tech-badge">Python</span>
-              <span class="tech-badge">Pandas</span>
-              <span class="tech-badge">NumPy</span>
-              <span class="tech-badge">Seaborn</span>
-            </div>
-            <div class="project-footer-actions">
-              <span class="project-view-link" data-project="cost_of_living">Explore Study <i class="fas fa-arrow-right"></i></span>
-              <a href="https://github.com/MohamedGomaa11111/global-cost-of-living-crisis-2026" target="_blank" rel="noopener noreferrer" class="project-github-icon" aria-label="GitHub Repo"><i class="fab fa-github"></i></a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 7: Global Importers -->
-        <div class="project-card reveal" data-category="powerbi" data-project="global_importers">
-          <div class="project-thumbnail">
-            <img src="assets/images/projects/global_importers/dashboard_preview.jpg" alt="Global Importers Enterprise Sales" loading="lazy">
-            <div class="project-thumbnail-overlay">
-              <button class="btn-open-case-study" data-project="global_importers">
-                <i class="fas fa-eye"></i> View Case Study
-              </button>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-category-tag">Power BI & Financial BI</div>
-            <h3 class="project-title">Global Importers Enterprise Sales Dashboard</h3>
-            <p class="project-excerpt">
-              Executive sales dashboard auditing $20.04M gross revenue and 1M+ units sold. Established automated Power Query ETL and verified a 49.92% net profit margin across global regions.
-            </p>
-            <div class="tech-badges-row">
-              <span class="tech-badge">Power BI</span>
-              <span class="tech-badge">DAX</span>
-              <span class="tech-badge">Power Query</span>
-              <span class="tech-badge">Margin Analysis</span>
-            </div>
-            <div class="project-footer-actions">
-              <span class="project-view-link" data-project="global_importers">Explore Study <i class="fas fa-arrow-right"></i></span>
-              <a href="https://github.com/MohamedGomaa11111/Global-Importers-Sales-Dashboard" target="_blank" rel="noopener noreferrer" class="project-github-icon" aria-label="GitHub Repo"><i class="fab fa-github"></i></a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 8: Retail Sales -->
-        <div class="project-card reveal" data-category="powerbi" data-project="retail_sales">
-          <div class="project-thumbnail">
-            <img src="assets/images/projects/retail_sales/dashboard_preview.png" alt="Retail Sales Performance" loading="lazy">
-            <div class="project-thumbnail-overlay">
-              <button class="btn-open-case-study" data-project="retail_sales">
-                <i class="fas fa-eye"></i> View Case Study
-              </button>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-category-tag">Power BI & Retail Analytics</div>
-            <h3 class="project-title">Retail Sales Performance Analytics</h3>
-            <p class="project-excerpt">
-              Multi-branch retail intelligence platform with DAX time-intelligence comparing MTD/YTD sales velocity, product category margins, and promotional campaign lifts.
-            </p>
-            <div class="tech-badges-row">
-              <span class="tech-badge">Power BI</span>
-              <span class="tech-badge">DAX</span>
-              <span class="tech-badge">Data Modeling</span>
-              <span class="tech-badge">Time Intelligence</span>
-            </div>
-            <div class="project-footer-actions">
-              <span class="project-view-link" data-project="retail_sales">Explore Study <i class="fas fa-arrow-right"></i></span>
-              <a href="https://github.com/MohamedGomaa11111/Retail-Sales-PowerBI-Dashboard" target="_blank" rel="noopener noreferrer" class="project-github-icon" aria-label="GitHub Repo"><i class="fab fa-github"></i></a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 9: Orders Analysis -->
-        <div class="project-card reveal" data-category="python" data-project="orders">
-          <div class="project-thumbnail">
-            <img src="assets/images/projects/orders/orders_chart_1.png" alt="Orders & Revenue Analysis" loading="lazy">
-            <div class="project-thumbnail-overlay">
-              <button class="btn-open-case-study" data-project="orders">
-                <i class="fas fa-eye"></i> View Case Study
-              </button>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-category-tag">Python & Customer Science</div>
-            <h3 class="project-title">E-Commerce Orders & Revenue Analytics</h3>
-            <p class="project-excerpt">
-              Comprehensive RFM customer segmentation and cohort retention analysis. Demonstrated that the top 12% customer tier generated 48.7% of cumulative profit margins.
-            </p>
-            <div class="tech-badges-row">
-              <span class="tech-badge">Python</span>
-              <span class="tech-badge">Pandas</span>
-              <span class="tech-badge">RFM Analysis</span>
-              <span class="tech-badge">Seaborn</span>
-            </div>
-            <div class="project-footer-actions">
-              <span class="project-view-link" data-project="orders">Explore Study <i class="fas fa-arrow-right"></i></span>
-              <a href="https://github.com/MohamedGomaa11111/Orders-Analysis" target="_blank" rel="noopener noreferrer" class="project-github-icon" aria-label="GitHub Repo"><i class="fab fa-github"></i></a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 10: Executive Sales Insights -->
-        <div class="project-card reveal" data-category="powerbi" data-project="executive_sales">
-          <div class="project-thumbnail">
-            <img src="assets/images/projects/executive_sales/dashboard_preview.jpg" alt="Executive Sales Insights" loading="lazy">
-            <div class="project-thumbnail-overlay">
-              <button class="btn-open-case-study" data-project="executive_sales">
-                <i class="fas fa-eye"></i> View Case Study
-              </button>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-category-tag">Power BI & Executive Reporting</div>
-            <h3 class="project-title">Executive Sales Insights & KPI Scorecards</h3>
-            <p class="project-excerpt">
-              Clean C-suite strategic reporting cockpit with dynamic target variance metrics, run-rate projections, and regional profitability rankings designed for fast executive reviews.
-            </p>
-            <div class="tech-badges-row">
-              <span class="tech-badge">Power BI</span>
-              <span class="tech-badge">DAX</span>
-              <span class="tech-badge">KPI Cards</span>
-              <span class="tech-badge">Trend Analysis</span>
-            </div>
-            <div class="project-footer-actions">
-              <span class="project-view-link" data-project="executive_sales">Explore Study <i class="fas fa-arrow-right"></i></span>
-              <a href="https://github.com/MohamedGomaa11111/Executive-Sales-Insights-PowerB" target="_blank" rel="noopener noreferrer" class="project-github-icon" aria-label="GitHub Repo"><i class="fab fa-github"></i></a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 11: Amazon Customer Analytics -->
-        <div class="project-card reveal" data-category="powerbi" data-project="amazon_customer">
-          <div class="project-thumbnail">
-            <img src="assets/images/projects/amazon_customer/dashboard_preview.jpg" alt="Amazon Customer Analytics" loading="lazy">
-            <div class="project-thumbnail-overlay">
-              <button class="btn-open-case-study" data-project="amazon_customer">
-                <i class="fas fa-eye"></i> View Case Study
-              </button>
-            </div>
-          </div>
-          <div class="project-body">
-            <div class="project-category-tag">Power BI & Customer Retention</div>
-            <h3 class="project-title">Amazon Customer Analytics & Retention Intelligence</h3>
-            <p class="project-excerpt">
-              Customer behavior intelligence uncovering repeat purchasing velocity (77.13% repeat rate) and isolating 2,000+ churned customer accounts for re-engagement campaigns.
-            </p>
-            <div class="tech-badges-row">
-              <span class="tech-badge">Power BI</span>
-              <span class="tech-badge">DAX</span>
-              <span class="tech-badge">Customer Churn</span>
-              <span class="tech-badge">Star Schema</span>
-            </div>
-            <div class="project-footer-actions">
-              <span class="project-view-link" data-project="amazon_customer">Explore Study <i class="fas fa-arrow-right"></i></span>
-              <a href="https://github.com/MohamedGomaa11111/Enterprise-Revenue-Dashboard" target="_blank" rel="noopener noreferrer" class="project-github-icon" aria-label="GitHub Repo"><i class="fab fa-github"></i></a>
-            </div>
-          </div>
-        </div>
-
       </div>
+    </section>
 
-    </div>
-  </section>
+    <!-- ================================================================
+         SERVICES — MOUSE-SPOTLIGHT GLASS BENTO
+         ================================================================ -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="section-badge" data-en="CAPABILITIES" data-ar="خدماتي وقدراتي">CAPABILITIES</span>
+          <h2 class="section-title" data-en="Full-Stack Analytics &amp; BI Solutions" data-ar="حلول متكاملة في تحليل البيانات وذكاء الأعمال">Full-Stack Analytics &amp; BI Solutions</h2>
+        </div>
 
-  <!-- TECHNICAL SKILLS SECTION -->
-  <section class="section" id="skills">
-    <div class="container">
-      
-      <div class="section-header reveal">
-        <span class="section-tag" data-en="Technical Arsenal" data-ar="الترسانة التقنية">Technical Arsenal</span>
-        <h2 class="section-title" data-en="Core Tools & Capabilities" data-ar="الأدوات والقدرات الأساسية">Core Tools & Capabilities</h2>
-        <p class="section-subtitle" data-en="Engineering-grounded skills verified across enterprise case studies." data-ar="مهارات مدعومة بالأسس الهندسية ومثبتة عملياً في دراسات الحالة.">Engineering-grounded skills verified across enterprise case studies.</p>
+        <div class="services-grid">
+          <div class="service-card spotlight-card reveal">
+            <div class="service-icon">✈</div>
+            <h3 data-en="Aviation &amp; Ops Command Centers" data-ar="مراكز قيادة الطيران والعمليات">Aviation &amp; Ops Command Centers</h3>
+            <p data-en="Large-scale BTS/FAA telemetry modeling, route profitability, delay drag, safety risk matrices, and executive PBIP/TMDL cockpits." data-ar="نمذجة بيانات الطيران الضخمة، ربحية المسارات، مخاطر السلامة، وبناء لوحات قيادة تنفيذية.">Large-scale BTS/FAA telemetry modeling, route profitability, delay drag, safety risk matrices, and executive PBIP/TMDL cockpits.</p>
+          </div>
+          <div class="service-card spotlight-card reveal">
+            <div class="service-icon">◈</div>
+            <h3 data-en="Power BI &amp; Advanced DAX" data-ar="لوحات Power BI ومقاييس DAX">Power BI &amp; Advanced DAX</h3>
+            <p data-en="Star &amp; Galaxy Schemas, USERELATIONSHIP role-playing, time intelligence, custom HTML5/SVG visuals, and drill-through navigation." data-ar="نماذج Star & Galaxy Schema، مقاييس DAX متقدمة، ومرئيات HTML5/SVG مخصصة.">Star &amp; Galaxy Schemas, USERELATIONSHIP role-playing, time intelligence, custom HTML5/SVG visuals, and drill-through navigation.</p>
+          </div>
+          <div class="service-card spotlight-card reveal">
+            <div class="service-icon">⌬</div>
+            <h3 data-en="SQL Server &amp; Data Warehousing" data-ar="SQL Server ومستودعات البيانات">SQL Server &amp; Data Warehousing</h3>
+            <p data-en="Normalized 3NF schemas, Multi-CTE pre-aggregation preventing fan-out traps, and LAG / DENSE_RANK diagnostics over millions of rows." data-ar="تصميم مخططات 3NF، استعلامات Multi-CTE دون تكرار، ودوال نافذية على ملايين الصفوف.">Normalized 3NF schemas, Multi-CTE pre-aggregation preventing fan-out traps, and LAG / DENSE_RANK diagnostics over millions of rows.</p>
+          </div>
+          <div class="service-card spotlight-card reveal">
+            <div class="service-icon">⚡</div>
+            <h3 data-en="Python Batch ETL &amp; PyArrow" data-ar="مسارات Python ETL و PyArrow">Python Batch ETL &amp; PyArrow</h3>
+            <p data-en="Memory-safe chunked ingestion for multi-GB Parquet/CSV archives, data quality audits, outlier capping, and automated pipelines." data-ar="معالجة ملفات Parquet/CSV الضخمة بدفعات موفرة للذاكرة وفحص جودة البيانات آلياً.">Memory-safe chunked ingestion for multi-GB Parquet/CSV archives, data quality audits, outlier capping, and automated pipelines.</p>
+          </div>
+          <div class="service-card spotlight-card reveal">
+            <div class="service-icon">◎</div>
+            <h3 data-en="ML Pricing &amp; Statistical Forecasting" data-ar="التسعير بالتعلم الآلي والتنبؤ الإحصائي">ML Pricing &amp; Statistical Forecasting</h3>
+            <p data-en="Leak-free Scikit-Learn regression (HGBR), OLS trends with 95% prediction intervals, ANOVA seasonality, and structural-break audits." data-ar="نماذج Scikit-Learn للتسعير العادل، التنبؤ الخطي بفترات ثقة 95%، وتحليل الموسمية.">Leak-free Scikit-Learn regression (HGBR), OLS trends with 95% prediction intervals, ANOVA seasonality, and structural-break audits.</p>
+          </div>
+          <div class="service-card spotlight-card reveal">
+            <div class="service-icon">✦</div>
+            <h3 data-en="AI-Powered Analytics Apps" data-ar="تطبيقات التحليل بالذكاء الاصطناعي">AI-Powered Analytics Apps</h3>
+            <p data-en="Bilingual Arabic/English Streamlit platforms integrating Google Gemini for natural-language-to-chart generation and auto-EDA." data-ar="تطبيقات Streamlit ثنائية اللغة تدمج Google Gemini لتوليد الرسوم البيانية باللغة الطبيعية.">Bilingual Arabic/English Streamlit platforms integrating Google Gemini for natural-language-to-chart generation and auto-EDA.</p>
+          </div>
+        </div>
       </div>
+    </section>
 
-      <div class="skills-grid">
-        
-        <!-- Category 1: Databases -->
-        <div class="skill-category-card reveal">
-          <div class="skill-card-header">
-            <div class="skill-card-icon"><i class="fas fa-database"></i></div>
-            <h3 class="skill-card-title" data-en="Databases & Querying" data-ar="قواعد البيانات والاستعلام">Databases & Querying</h3>
-          </div>
-          <div class="skill-bars-list">
-            <div class="skill-bar-item">
-              <div class="skill-meta"><span class="skill-name">SQL Server (T-SQL)</span><span class="skill-pct">95%</span></div>
-              <div class="progress-track"><div class="progress-fill" style="width: 95%;"></div></div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-meta"><span class="skill-name">Multi-CTEs & Pre-aggregation</span><span class="skill-pct">92%</span></div>
-              <div class="progress-track"><div class="progress-fill" style="width: 92%;"></div></div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-meta"><span class="skill-name">Window Functions (LAG, RANK)</span><span class="skill-pct">90%</span></div>
-              <div class="progress-track"><div class="progress-fill" style="width: 90%;"></div></div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-meta"><span class="skill-name">Schema Normalization (3NF)</span><span class="skill-pct">88%</span></div>
-              <div class="progress-track"><div class="progress-fill" style="width: 88%;"></div></div>
-            </div>
-          </div>
+    <!-- ================================================================
+         SKILLS — ANIMATED GRADIENT BARS
+         ================================================================ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="section-badge" data-en="TECHNICAL ARSENAL" data-ar="المهارات التقنية">TECHNICAL ARSENAL</span>
+          <h2 class="section-title" data-en="Core Technologies &amp; Mastery" data-ar="الأدوات والقدرات الأساسية">Core Technologies &amp; Mastery</h2>
         </div>
 
-        <!-- Category 2: BI Tools -->
-        <div class="skill-category-card reveal">
-          <div class="skill-card-header">
-            <div class="skill-card-icon"><i class="fas fa-chart-bar"></i></div>
-            <h3 class="skill-card-title" data-en="BI & Analysis Tools" data-ar="أدوات ذكاء الأعمال والتحليل">BI & Analysis Tools</h3>
+        <div class="skills-grid">
+          <div class="skill-card spotlight-card reveal">
+            <h3 data-en="Databases &amp; SQL" data-ar="قواعد البيانات و SQL">Databases &amp; SQL</h3>
+            <div class="skill-row"><div class="skill-meta"><span>SQL Server (T-SQL)</span><b>96%</b></div><div class="bar-track"><span class="bar-fill" style="--w:96%"></span></div></div>
+            <div class="skill-row"><div class="skill-meta"><span>Multi-CTEs &amp; Window Functions</span><b>94%</b></div><div class="bar-track"><span class="bar-fill" style="--w:94%"></span></div></div>
+            <div class="skill-row"><div class="skill-meta"><span>Star &amp; Galaxy Schema DW</span><b>93%</b></div><div class="bar-track"><span class="bar-fill" style="--w:93%"></span></div></div>
+            <div class="skill-row"><div class="skill-meta"><span>PostgreSQL &amp; 3NF Modeling</span><b>89%</b></div><div class="bar-track"><span class="bar-fill" style="--w:89%"></span></div></div>
           </div>
-          <div class="skill-bars-list">
-            <div class="skill-bar-item">
-              <div class="skill-meta"><span class="skill-name">Power BI (Interactive Dashboards)</span><span class="skill-pct">95%</span></div>
-              <div class="progress-track"><div class="progress-fill" style="width: 95%;"></div></div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-meta"><span class="skill-name">DAX (Time Intelligence, Iterators)</span><span class="skill-pct">92%</span></div>
-              <div class="progress-track"><div class="progress-fill" style="width: 92%;"></div></div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-meta"><span class="skill-name">Power Query (M Code ETL)</span><span class="skill-pct">90%</span></div>
-              <div class="progress-track"><div class="progress-fill" style="width: 90%;"></div></div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-meta"><span class="skill-name">Advanced Excel & Power Pivot</span><span class="skill-pct">88%</span></div>
-              <div class="progress-track"><div class="progress-fill" style="width: 88%;"></div></div>
-            </div>
+
+          <div class="skill-card spotlight-card reveal">
+            <h3 data-en="BI &amp; Visualization" data-ar="ذكاء الأعمال والتصوير">BI &amp; Visualization</h3>
+            <div class="skill-row"><div class="skill-meta"><span>Power BI (PBIP / TMDL)</span><b>96%</b></div><div class="bar-track"><span class="bar-fill" style="--w:96%"></span></div></div>
+            <div class="skill-row"><div class="skill-meta"><span>DAX &amp; Time Intelligence</span><b>93%</b></div><div class="bar-track"><span class="bar-fill" style="--w:93%"></span></div></div>
+            <div class="skill-row"><div class="skill-meta"><span>Power Query (M) &amp; Excel</span><b>90%</b></div><div class="bar-track"><span class="bar-fill" style="--w:90%"></span></div></div>
+            <div class="skill-row"><div class="skill-meta"><span>HTML5 / SVG Custom Visuals</span><b>87%</b></div><div class="bar-track"><span class="bar-fill" style="--w:87%"></span></div></div>
+          </div>
+
+          <div class="skill-card spotlight-card reveal">
+            <h3 data-en="Python, ML &amp; AI" data-ar="البرمجة وتعلم الآلة">Python, ML &amp; AI</h3>
+            <div class="skill-row"><div class="skill-meta"><span>Pandas, NumPy &amp; PyArrow</span><b>92%</b></div><div class="bar-track"><span class="bar-fill" style="--w:92%"></span></div></div>
+            <div class="skill-row"><div class="skill-meta"><span>Scikit-Learn (HGBR / OLS)</span><b>86%</b></div><div class="bar-track"><span class="bar-fill" style="--w:86%"></span></div></div>
+            <div class="skill-row"><div class="skill-meta"><span>Plotly, Seaborn &amp; Matplotlib</span><b>88%</b></div><div class="bar-track"><span class="bar-fill" style="--w:88%"></span></div></div>
+            <div class="skill-row"><div class="skill-meta"><span>Streamlit &amp; Google Gemini</span><b>84%</b></div><div class="bar-track"><span class="bar-fill" style="--w:84%"></span></div></div>
           </div>
         </div>
-
-        <!-- Category 3: Programming & Data Science -->
-        <div class="skill-category-card reveal">
-          <div class="skill-card-header">
-            <div class="skill-card-icon"><i class="fab fa-python"></i></div>
-            <h3 class="skill-card-title" data-en="Programming & AI" data-ar="البرمجة والذكاء الاصطناعي">Programming & AI</h3>
-          </div>
-          <div class="skill-bars-list">
-            <div class="skill-bar-item">
-              <div class="skill-meta"><span class="skill-name">Python (Pandas, NumPy)</span><span class="skill-pct">88%</span></div>
-              <div class="progress-track"><div class="progress-fill" style="width: 88%;"></div></div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-meta"><span class="skill-name">Matplotlib & Seaborn</span><span class="skill-pct">85%</span></div>
-              <div class="progress-track"><div class="progress-fill" style="width: 85%;"></div></div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-meta"><span class="skill-name">Streamlit Web Apps</span><span class="skill-pct">82%</span></div>
-              <div class="progress-track"><div class="progress-fill" style="width: 82%;"></div></div>
-            </div>
-            <div class="skill-bar-item">
-              <div class="skill-meta"><span class="skill-name">Google Gemini AI Integration</span><span class="skill-pct">80%</span></div>
-              <div class="progress-track"><div class="progress-fill" style="width: 80%;"></div></div>
-            </div>
-          </div>
-        </div>
-
       </div>
+    </section>
 
-    </div>
-  </section>
+    <!-- ================================================================
+         CONTACT SECTION
+         ================================================================ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="section-badge" data-en="LET’S CONNECT" data-ar="تواصل معي">LET’S CONNECT</span>
+          <h2 class="section-title" data-en="Ready to Deliver Measurable Impact" data-ar="جاهز لبناء تحليلات ذات أثر ملموس">Ready to Deliver Measurable Impact</h2>
+        </div>
 
-  <!-- CONTACT SECTION -->
-  <section class="section" id="contact">
-    <div class="container">
-      
-      <div class="section-header reveal">
-        <span class="section-tag" data-en="Get in Touch" data-ar="تواصل معي">Get in Touch</span>
-        <h2 class="section-title" data-en="Let's Build Something Impactful" data-ar="دعنا نبني تحليلات ذات أثر">Let's Build Something Impactful</h2>
-        <p class="section-subtitle" data-en="Available for full-time Data Analyst roles, consulting projects, and BI engineering." data-ar="متاح لفرص العمل بدوام كامل، والمشاريع الاستشارية وهندسة ذكاء الأعمال.">Available for full-time Data Analyst roles, consulting projects, and BI engineering.</p>
-      </div>
-
-      <div class="contact-grid">
-        
-        <!-- Left: Contact Details -->
-        <div class="contact-info-panel reveal">
-          
-          <a href="mailto:mohamed.gomaa.da@gmail.com" class="contact-method-card">
-            <div class="contact-icon-circle"><i class="fas fa-envelope"></i></div>
-            <div>
-              <div class="contact-detail-label" data-en="Direct Email" data-ar="البريد الإلكتروني">Direct Email</div>
-              <div class="contact-detail-val">mohamed.gomaa.da@gmail.com</div>
+        <div class="contact-grid">
+          <div class="contact-cards reveal">
+            <div class="contact-item spotlight-card">
+              <div class="c-icon">✉</div>
+              <div class="c-meta">
+                <small data-en="Direct Email" data-ar="البريد الإلكتروني">Direct Email</small>
+                <a href="mailto:mohamed.gomaa.da@gmail.com">mohamed.gomaa.da@gmail.com</a>
+              </div>
+              <button type="button" class="copy-btn" id="copy-email-btn" data-copy="mohamed.gomaa.da@gmail.com">Copy</button>
             </div>
-          </a>
-
-          <a href="https://wa.me/201032174365" target="_blank" rel="noopener noreferrer" class="contact-method-card">
-            <div class="contact-icon-circle"><i class="fab fa-whatsapp"></i></div>
-            <div>
-              <div class="contact-detail-label" data-en="WhatsApp & Phone" data-ar="الهاتف والواتساب">WhatsApp & Phone</div>
-              <div class="contact-detail-val">+20 103 217 4365</div>
-            </div>
-          </a>
-
-          <a href="https://www.linkedin.com/in/mohamed-gomaa-b405582a9" target="_blank" rel="noopener noreferrer" class="contact-method-card">
-            <div class="contact-icon-circle"><i class="fab fa-linkedin-in"></i></div>
-            <div>
-              <div class="contact-detail-label">LinkedIn Profile</div>
-              <div class="contact-detail-val">mohamed-gomaa-b405582a9</div>
-            </div>
-          </a>
-
-          <a href="https://github.com/MohamedGomaa11111" target="_blank" rel="noopener noreferrer" class="contact-method-card">
-            <div class="contact-icon-circle"><i class="fab fa-github"></i></div>
-            <div>
-              <div class="contact-detail-label">GitHub Repository</div>
-              <div class="contact-detail-val">MohamedGomaa11111</div>
-            </div>
-          </a>
-
-          <div class="contact-method-card">
-            <div class="contact-icon-circle"><i class="fas fa-map-marker-alt"></i></div>
-            <div>
-              <div class="contact-detail-label" data-en="Location" data-ar="الموقع">Location</div>
-              <div class="contact-detail-val" data-en="Aswan, Egypt (Open to Remote & Relocation)" data-ar="أسوان، مصر (متاح للعمل عن بعد أو الانتقال)">Aswan, Egypt (Open to Remote & Relocation)</div>
+            <a href="https://wa.me/201032174365" target="_blank" rel="noopener noreferrer" class="contact-item spotlight-card">
+              <div class="c-icon">☎</div>
+              <div class="c-meta">
+                <small data-en="WhatsApp &amp; Phone" data-ar="واتساب وهاتف">WhatsApp &amp; Phone</small>
+                <span dir="ltr">+20 103 217 4365</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/mohamed-gomaa-b405582a9" target="_blank" rel="noopener noreferrer" class="contact-item spotlight-card">
+              <div class="c-icon">in</div>
+              <div class="c-meta">
+                <small>LinkedIn</small>
+                <span>mohamed-gomaa-b405582a9</span>
+              </div>
+            </a>
+            <a href="https://github.com/MohamedGomaa11111" target="_blank" rel="noopener noreferrer" class="contact-item spotlight-card">
+              <div class="c-icon">⌘</div>
+              <div class="c-meta">
+                <small>GitHub</small>
+                <span>github.com/MohamedGomaa11111</span>
+              </div>
+            </a>
+            <div class="contact-item spotlight-card">
+              <div class="c-icon">◎</div>
+              <div class="c-meta">
+                <small data-en="Location" data-ar="الموقع">Location</small>
+                <span data-en="Aswan, Egypt (Remote &amp; Relocation)" data-ar="أسوان، مصر (متاح عن بعد أو بالانتقال)">Aswan, Egypt (Remote &amp; Relocation)</span>
+              </div>
             </div>
           </div>
 
-        </div>
-
-        <!-- Right: Contact Form -->
-        <div class="contact-form-panel reveal">
-          <form id="contact-form">
-            <div class="form-group">
-              <label class="form-label" for="form-name" data-en="Your Name" data-ar="الاسم الكريم">Your Name</label>
-              <input type="text" id="form-name" class="form-input" required placeholder="John Doe">
+          <form class="contact-form spotlight-card reveal" id="contact-form" novalidate>
+            <div class="form-row-2">
+              <div class="field">
+                <label for="form-name" data-en="Your Name" data-ar="الاسم">Your Name</label>
+                <input id="form-name" type="text" required placeholder="John Doe">
+              </div>
+              <div class="field">
+                <label for="form-email" data-en="Email Address" data-ar="البريد الإلكتروني">Email Address</label>
+                <input id="form-email" type="email" required placeholder="you@company.com">
+              </div>
             </div>
-
-            <div class="form-group">
-              <label class="form-label" for="form-email" data-en="Your Email" data-ar="البريد الإلكتروني">Your Email</label>
-              <input type="email" id="form-email" class="form-input" required placeholder="john@example.com">
+            <div class="field">
+              <label for="form-subject" data-en="Subject" data-ar="الموضوع">Subject</label>
+              <input id="form-subject" type="text" required placeholder="Data Analyst Role / BI Project">
             </div>
-
-            <div class="form-group">
-              <label class="form-label" for="form-subject" data-en="Subject" data-ar="الموضوع">Subject</label>
-              <input type="text" id="form-subject" class="form-input" required placeholder="Data Analyst Opportunity / Project Discussion">
+            <div class="field">
+              <label for="form-message" data-en="Message" data-ar="الرسالة">Message</label>
+              <textarea id="form-message" rows="4" required placeholder="Tell me about your team, dataset, or project..."></textarea>
             </div>
-
-            <div class="form-group">
-              <label class="form-label" for="form-message" data-en="Message" data-ar="الرسالة">Message</label>
-              <textarea id="form-message" class="form-textarea" required placeholder="Hello Mohamed, I reviewed your portfolio and would like to discuss..."></textarea>
-            </div>
-
-            <button type="submit" class="btn-submit-form" data-en="Send Message" data-ar="إرسال الرسالة">
-              <i class="fas fa-paper-plane"></i>
-              <span>Send Message</span>
-            </button>
+            <button type="submit" class="btn btn-gold btn-block" data-en="Send Message via Email" data-ar="إرسال الرسالة عبر البريد">Send Message via Email</button>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
           </form>
         </div>
-
       </div>
+    </section>
+  </main>
 
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <div class="brand-monogram">MG</div>
-          <div>
-            <div class="brand-title">Mohamed Gomaa</div>
-            <div class="brand-subtitle" data-en="Data Analyst & BI Specialist" data-ar="محلل بيانات وذكاء أعمال">Data Analyst & BI Specialist</div>
-          </div>
-        </div>
-
-        <div class="footer-copy">
-          &copy; 2026 Mohamed Gomaa. All rights reserved.
-        </div>
-
-        <button class="back-to-top-btn" id="back-to-top" aria-label="Back to Top">
-          <i class="fas fa-arrow-up"></i>
-        </button>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand">
+        <span class="brand-badge">MG</span>
+        <span class="brand-text">
+          <strong>Mohamed Gomaa</strong>
+          <small data-en="Data Analyst &amp; Aviation BI" data-ar="محلل بيانات وذكاء أعمال الطيران">Data Analyst &amp; Aviation BI</small>
+        </span>
       </div>
+      <p class="footer-copy">&copy; <span id="current-year"></span> Mohamed Gomaa. <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></p>
+      <button type="button" class="top-btn" id="back-to-top" aria-label="Back to top">↑</button>
     </div>
   </footer>
 
   <!-- CASE STUDY MODAL -->
-  <div class="modal-overlay" id="case-study-modal" role="dialog" aria-modal="true">
-    <div class="modal-container">
-      <button class="modal-close-btn" id="modal-close-btn" aria-label="Close Modal">&times;</button>
-      
+  <div class="modal-backdrop" id="case-study-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-panel" tabindex="-1">
+      <div class="modal-topbar">
+        <div class="modal-meta">
+          <span class="modal-idx" id="modal-index">CASE 01</span>
+          <span class="modal-cat" id="modal-category">Aviation</span>
+        </div>
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close modal">✕</button>
+      </div>
       <div class="modal-header">
-        <div class="modal-category-tag" id="modal-category">Category</div>
-        <h2 class="modal-title" id="modal-title">Project Title</h2>
-        <div class="modal-tech-list" id="modal-tech-list"></div>
+        <h2 id="modal-title">Project Title</h2>
+        <p id="modal-subtitle"></p>
+        <div class="modal-tech" id="modal-tech-list"></div>
       </div>
-
-      <div class="modal-tab-nav">
-        <button class="modal-tab-btn active" data-tab="overview" data-en="Overview" data-ar="نظرة عامة">Overview</button>
-        <button class="modal-tab-btn" data-tab="architecture" data-en="Architecture" data-ar="البنية التقنية">Architecture</button>
-        <button class="modal-tab-btn" data-tab="visuals" data-en="Visuals & Charts" data-ar="المخططات والمعاينات">Visuals & Charts</button>
-        <button class="modal-tab-btn" data-tab="findings" data-en="Key Findings" data-ar="أبرز النتائج">Key Findings</button>
+      <div class="modal-tabs" role="tablist" aria-label="Project details tabs">
+        <button type="button" class="modal-tab active" role="tab" id="tab-btn-overview" aria-selected="true" aria-controls="tab-overview" data-tab="overview" data-en="Overview" data-ar="نظرة عامة">Overview</button>
+        <button type="button" class="modal-tab" role="tab" id="tab-btn-architecture" aria-selected="false" aria-controls="tab-architecture" data-tab="architecture" data-en="Architecture" data-ar="البنية التقنية">Architecture</button>
+        <button type="button" class="modal-tab" role="tab" id="tab-btn-visuals" aria-selected="false" aria-controls="tab-visuals" data-tab="visuals" data-en="Visuals &amp; Screens" data-ar="الشاشات والرسوم">Visuals &amp; Screens</button>
+        <button type="button" class="modal-tab" role="tab" id="tab-btn-findings" aria-selected="false" aria-controls="tab-findings" data-tab="findings" data-en="Key Findings" data-ar="النتائج">Key Findings</button>
       </div>
-
       <div class="modal-body">
-        
-        <!-- Tab 1: Overview -->
-        <div class="modal-tab-pane active" id="tab-overview">
-          <div class="modal-section-block">
-            <h4 class="modal-section-title"><i class="fas fa-exclamation-triangle"></i> Business Challenge</h4>
-            <p class="modal-p" id="modal-challenge"></p>
-          </div>
-          <div class="modal-section-block">
-            <h4 class="modal-section-title"><i class="fas fa-tools"></i> Analytical Approach</h4>
-            <p class="modal-p" id="modal-approach"></p>
-          </div>
-          <div class="modal-section-block">
-            <h4 class="modal-section-title"><i class="fas fa-chart-line"></i> Measurable Impact</h4>
-            <p class="modal-p" id="modal-impact"></p>
+        <div class="modal-pane active" id="tab-overview" role="tabpanel" aria-labelledby="tab-btn-overview">
+          <div class="modal-kpi-row" id="modal-kpi-row"></div>
+          <div class="dossier-grid">
+            <div class="dossier-box"><h3 data-en="Objective" data-ar="الهدف">Objective</h3><p id="modal-challenge"></p></div>
+            <div class="dossier-box"><h3 data-en="Technical Approach" data-ar="المنهجية التقنية">Technical Approach</h3><p id="modal-approach"></p></div>
+            <div class="dossier-box full"><h3 data-en="Verified Impact" data-ar="الأثر الموثّق">Verified Impact</h3><p id="modal-impact"></p></div>
           </div>
         </div>
-
-        <!-- Tab 2: Architecture -->
-        <div class="modal-tab-pane" id="tab-architecture">
-          <div class="modal-section-block">
-            <h4 class="modal-section-title"><i class="fas fa-sitemap"></i> Data Pipeline & Architecture</h4>
-            <p class="modal-p" id="modal-arch-desc"></p>
-          </div>
-          <div class="modal-section-block">
-            <h4 class="modal-section-title"><i class="fas fa-layer-group"></i> Key System Components</h4>
-            <ul class="modal-list" id="modal-arch-components"></ul>
-          </div>
+        <div class="modal-pane" id="tab-architecture" role="tabpanel" aria-labelledby="tab-btn-architecture" hidden>
+          <p class="modal-lead" id="modal-arch-desc"></p>
+          <ol class="dossier-list" id="modal-arch-components"></ol>
         </div>
-
-        <!-- Tab 3: Visuals & Charts Gallery -->
-        <div class="modal-tab-pane" id="tab-visuals">
-          <div class="modal-gallery-grid" id="modal-gallery"></div>
+        <div class="modal-pane" id="tab-visuals" role="tabpanel" aria-labelledby="tab-btn-visuals" hidden>
+          <div class="modal-gallery" id="modal-gallery"></div>
         </div>
-
-        <!-- Tab 4: Findings -->
-        <div class="modal-tab-pane" id="tab-findings">
-          <div class="modal-section-block">
-            <h4 class="modal-section-title"><i class="fas fa-check-circle"></i> Quantified Business Outcomes</h4>
-            <ul class="modal-list" id="modal-findings-list"></ul>
-          </div>
+        <div class="modal-pane" id="tab-findings" role="tabpanel" aria-labelledby="tab-btn-findings" hidden>
+          <ul class="dossier-findings" id="modal-findings-list"></ul>
         </div>
-
       </div>
-
       <div class="modal-footer">
-        <a href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary" id="modal-pdf-link" style="display: none;">
-          <i class="fas fa-file-pdf"></i>
-          <span>View Case Study PDF</span>
-        </a>
-        <a href="#" target="_blank" rel="noopener noreferrer" class="btn-primary" id="modal-github-link">
-          <i class="fab fa-github"></i>
-          <span>View on GitHub</span>
-        </a>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-glass" id="modal-pdf-link" hidden data-en="Executive PDF" data-ar="التقرير التنفيذي PDF">Executive PDF</a>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-glass" id="modal-live-link" hidden data-en="Launch Live App" data-ar="تشغيل التطبيق">Launch Live App</a>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-gold" id="modal-github-link"><span id="modal-github-label">View Repository</span> ↗</a>
       </div>
-
     </div>
   </div>
 
-  <!-- LIGHTBOX FOR IMAGES -->
-  <div class="lightbox-overlay" id="lightbox">
-    <button class="lightbox-close-btn" id="lightbox-close">&times;</button>
-    <img src="" alt="" class="lightbox-img" id="lightbox-img">
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full screen preview" aria-hidden="true">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">✕</button>
+    <figure class="lightbox-figure">
+      <img alt="" id="lightbox-img">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
   </div>
 
-  <!-- SCRIPTS -->
-  <script src="assets/js/case-studies-data.js"></script>
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/case-studies-data.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>
