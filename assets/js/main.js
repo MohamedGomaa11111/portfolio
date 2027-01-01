@@ -21,6 +21,11 @@
   const $$ = (s, c = document) => Array.from(c.querySelectorAll(s));
   const esc = (v) => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
   const loc = (o, en, ar) => (state.lang === 'AR' && o[ar]) ? o[ar] : (o[en] ?? '');
+  const trackEvent = (name, params) => {
+    if (window.PortfolioAnalytics && typeof window.PortfolioAnalytics.track === 'function') {
+      window.PortfolioAnalytics.track(name, params);
+    }
+  };
 
   function filteredList(cat) {
     return cat === 'all' ? PROJECTS.slice() : PROJECTS.filter((p) => (p.categories || []).includes(cat));
@@ -405,6 +410,7 @@
     });
     positionFilterIndicator();
     renderProjects(true);
+    trackEvent('filter_projects', { category: cat, result_count: filteredList(cat).length });
   }
 
   function initProjects() {
@@ -434,12 +440,22 @@
       const a = p.id === `tab-${id}`;
       p.classList.toggle('active', a); p.hidden = !a;
     });
+    if (modal.classList.contains('open')) {
+      trackEvent('view_project_tab', { tab: id, project_id: state.activeProjectId || '' });
+    }
   }
 
   function openModal(id, trigger) {
     const p = PROJECTS.find((x) => x.id === id);
     if (!p || !modal) return;
     state.lastTrigger = trigger || document.activeElement;
+    state.activeProjectId = p.id;
+    trackEvent('open_project', {
+      project_id: p.id,
+      project_title: p.title,
+      category: p.categoryLabel,
+      tier: p.featured ? 'featured' : 'archive'
+    });
     $('#modal-index').textContent = `CASE ${p.index}`;
     $('#modal-category').textContent = loc(p, 'categoryLabel', 'categoryLabelAr');
     $('#modal-title').textContent = loc(p, 'title', 'titleAr');
@@ -543,6 +559,7 @@
       try { await navigator.clipboard.writeText(copy.dataset.copy); } catch {}
       copy.textContent = state.lang === 'AR' ? 'تم النسخ' : 'Copied!';
       copy.classList.add('copied');
+      trackEvent('copy_email', { placement: 'contact' });
       setTimeout(() => { copy.textContent = state.lang === 'AR' ? 'نسخ' : 'Copy'; copy.classList.remove('copied'); }, 2000);
     });
     const form = $('#contact-form'), fb = $('#form-feedback');
@@ -551,6 +568,7 @@
       const n = $('#form-name').value.trim(), em = $('#form-email').value.trim(), s = $('#form-subject').value.trim(), m = $('#form-message').value.trim();
       if (!n || !em || !s || !m) { fb.textContent = state.lang === 'AR' ? 'يرجى تعبئة جميع الحقول.' : 'Please complete all fields.'; fb.classList.add('is-error'); return; }
       fb.textContent = state.lang === 'AR' ? 'جاري فتح تطبيق البريد...' : 'Opening your email client...'; fb.classList.remove('is-error');
+      trackEvent('contact_form_submit', { method: 'mailto' });
       window.location.href = `mailto:mohamed.gomaa.da@gmail.com?subject=${encodeURIComponent(s)}&body=${encodeURIComponent(`Name: ${n}\nEmail: ${em}\n\n${m}`)}`;
     });
   }
@@ -568,7 +586,11 @@
     initProjects();
     initModals();
     initContact();
-    $('#lang-toggle').addEventListener('click', () => applyLang(state.lang === 'EN' ? 'AR' : 'EN'));
+    $('#lang-toggle').addEventListener('click', () => {
+      const next = state.lang === 'EN' ? 'AR' : 'EN';
+      applyLang(next);
+      trackEvent('language_switch', { language: next });
+    });
     if (state.lang === 'AR') applyLang('AR');
   });
 })();
